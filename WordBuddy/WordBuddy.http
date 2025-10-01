@@ -1,0 +1,6 @@
+@WordBuddy_HostAddress = http://localhost:5263
+
+GET {{WordBuddy_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
